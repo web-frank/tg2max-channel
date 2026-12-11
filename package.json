@@ -1,0 +1,59 @@
+{
+  "name": "tg2max-channel",
+  "version": "0.1.0",
+  "description": "Mirror a Telegram channel to a MAX channel in real time (watch) and import archives from Telegram Desktop result.json.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "tg2max-channel": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Daniel Raskopin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/web-frank/tg2max-channel.git"
+  },
+  "homepage": "https://github.com/web-frank/tg2max-channel#readme",
+  "bugs": {
+    "url": "https://github.com/web-frank/tg2max-channel/issues"
+  },
+  "keywords": [
+    "telegram",
+    "max-messenger",
+    "channel-mirror",
+    "bot",
+    "archive-import",
+    "typescript"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

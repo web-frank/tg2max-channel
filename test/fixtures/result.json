@@ -1,0 +1,27 @@
+{
+  "name": "Synthetic Demo Channel",
+  "type": "public_channel",
+  "id": 1000001,
+  "messages": [
+    { "id": 1, "type": "service", "date": "2026-01-01T09:00:00", "text": "" },
+    { "id": 2, "type": "message", "date": "2026-01-02T10:00:00", "text": "Post 1: plain text announcement." },
+    { "id": 3, "type": "message", "date": "2026-01-03T10:00:00", "text": [{ "type": "bold", "text": "Release" }, " v0.1 is out with ", { "type": "code", "text": "npm test" }] },
+    { "id": 4, "type": "message", "date": "2026-01-04T10:00:00", "text": ["Read ", { "type": "text_link", "text": "docs", "href": "https://example.test/docs" }] },
+    { "id": 5, "type": "message", "date": "2026-01-05T10:00:00", "photo": "photos/sample.png", "text": "Post 4 with synthetic photo." },
+    { "id": 6, "type": "message", "date": "2026-01-06T10:00:00", "text": [{ "type": "italic", "text": "Italic note" }, " and ", { "type": "strikethrough", "text": "old" }] },
+    { "id": 7, "type": "message", "date": "2026-01-07T10:00:00", "text": "Post 6: weekly digest." },
+    { "id": 8, "type": "message", "date": "2026-01-08T10:00:00", "text": "Post 7: checklist update." },
+    { "id": 9, "type": "message", "date": "2026-01-09T10:00:00", "text": "Post 8: roadmap summary." },
+    { "id": 10, "type": "message", "date": "2026-01-10T10:00:00", "text": "Post 9: short tip." },
+    { "id": 11, "type": "message", "date": "2026-01-11T10:00:00", "text": [{ "type": "pre", "text": "const x = 42;" }] },
+    { "id": 12, "type": "message", "date": "2026-01-12T10:00:00", "text": "Post 11: changelog item." },
+    { "id": 13, "type": "message", "date": "2026-01-13T10:00:00", "text": "Post 12: architecture note." },
+    { "id": 14, "type": "message", "date": "2026-01-14T10:00:00", "text": "Post 13: benchmark result." },
+    { "id": 15, "type": "message", "date": "2026-01-15T10:00:00", "text": "Post 14: bugfix summary." },
+    { "id": 16, "type": "message", "date": "2026-01-16T10:00:00", "text": "Post 15: Q&A recap." },
+    { "id": 17, "type": "message", "date": "2026-01-17T10:00:00", "text": "Post 16: deployment guide." },
+    { "id": 18, "type": "message", "date": "2026-01-18T10:00:00", "text": "Post 17: backup reminder." },
+    { "id": 19, "type": "message", "date": "2026-01-19T10:00:00", "text": "Post 18: security note." },
+    { "id": 20, "type": "message", "date": "2026-01-20T10:00:00", "text": "Post 19: closing note." }
+  ]
+}
